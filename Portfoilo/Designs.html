@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deesmond Mensah</title>
+    <style>
+        body {
+            background-color: lightskyblue;;
+            place-items: center;
+            animation-name: example;
+            animation-duration: 4s;
+            animation-timing-function: ease-in-out;
+        }
+        @keyframes example {
+            from {opacity: 0; transform: translateY(-20px);}
+            to {opacity: 1; transform: translateX(0);}
+        }
+        .dropdown {     /*For the menu box design*/
+            background-color: transparent;
+            padding: 16px;
+            font-size: 30px;
+            border: none;
+            border-radius: 20px;
+            position: sticky;
+            top: 0;
+        }
+        .dropdown-content { /*appearence of content in the dropdown box*/
+            display: none;
+            position: absolute;
+            font-size: 15px;
+            right: 0;
+            background-color: #f9f9f9;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+            z-index: 1;
+        }
+        .dropdown-content a { /*For to link in the dropdown box*/
+            color: rgb(0, 0, 0);
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+        }
+        .dropdown-content a:hover {  /*For the content in the menu drop down*/
+            background-color: rgb(3, 3, 3);
+            color: white;
+        }
+        .dropdown:hover .dropdown-content { /*For the dropdown box to appear when hovered*/
+            display: block;
+        }
+        img {
+            margin: 5px;
+            border: 1px solid #ccc;
+            display: block;
+        }
+        img:hover {
+            border: 1px solid #777;
+        }
+        img {
+            width: 30%;
+            height: 30%;
+        }
+    </style>
+</head>
+<body>
+    <div class="dropdown" style="float:right">
+        <span><b>≡</b></span>
+        <div class="dropdown-content">
+            <p><a href="Home.html">🏠Home</a></p>
+            <p><a href="Designs.html">⚒️Projects</a></p>
+            <p><a href="Contact.html">📞Contact</a></p>
+        </div>
+    </div>
+    </div>
+    <h1>DESIGN GALLERY</h1>
+    <img src="God's grace beauty salon - Copy.jpg" alt="design 1" width="150" height="200">
+    <img src="Prophetic Night flyer copy.jpg" alt="design 2" width="200" height="150">
+    <img src="COP revival 2.jpg" alt="design 3" width="150" height="200">
+    <img src="Classes.jpg" alt="design 4" width="150" height="200">
+    <img src="Addmission flyer.jpg" alt="design 5" width="200" height="150">
+    <img src="Birthday wish.jpg" alt="design 6" width="150" height="200">
+
+    <div id="imageModal" class="modal">
+      <span class="close">&times;</span>
+      <img class="modal-content" id="modalImage">
+    </div>
+
+</body>
+</html>
